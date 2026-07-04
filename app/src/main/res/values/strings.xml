@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">WisataApp</string>
+    <string name="loading">Loading wisata...</string>
+    <string name="detail_title">Detail Wisata</string>
+    <string name="source_api">Sumber API</string>
+    <string name="reviews">Ulasan</string>
+</resources>

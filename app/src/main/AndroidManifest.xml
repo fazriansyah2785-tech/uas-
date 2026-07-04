@@ -1,0 +1,24 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.wisata">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@android:drawable/ic_menu_mapmode"
+        android:label="@string/app_name"
+        android:roundIcon="@android:drawable/ic_menu_mapmode"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WisataApp"
+        android:usesCleartextTraffic="true">
+        <activity android:name="com.example.wisata.DetailActivity"
+            android:exported="false" />
+        <activity android:name="com.example.wisata.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

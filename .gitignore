@@ -1,0 +1,18 @@
+# Gradle files
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+*.hprof
+
+# Local configuration
+local.properties
+
+# Kotlin
+*.kotlin_module
+
+# Generated files
+app/src/main/res/raw/gradle-wrapper.jar
